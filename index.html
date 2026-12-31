@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#120d25" />
+  <title>Untuk Kamu, di Tahun Baru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="nav"><div class="brand">✦ <span id="navName">Untuk kamu</span></div><button class="music-btn" id="musicBtn">♫ <span>Putar lagu</span></button></header>
+
+  <main>
+    <section class="hero section reveal">
+      <div class="hero-copy"><p class="eyebrow">SEBUAH BAB YANG KEMBALI DITULIS</p><h1>Untuk <em id="herName">kamu</em>, yang kembali hadir.</h1><p class="lead" id="introText"></p><button class="primary" id="startBtn">Buka cerita kita <span>→</span></button></div>
+      <div class="hero-photo"><div class="photo-frame"><img id="heroImage" alt="Foto kenangan kita"><span class="photo-label">our little universe</span></div><div class="orb orb-one"></div><div class="orb orb-two"></div></div>
+    </section>
+
+    <section class="section memories reveal" id="memories"><div class="section-heading"><p class="eyebrow">YANG PERNAH KITA LEWATI</p><h2>Jarak pernah ada,<br><em>tapi cerita belum selesai.</em></h2></div><div class="timeline" id="timeline"></div></section>
+
+    <section class="section reasons reveal"><div class="reason-art"><span class="big-heart">♥</span></div><div><p class="eyebrow">TENTANG KITA</p><h2>Alasan aku masih<br><em>percaya pada kita.</em></h2><div class="reason-list" id="reasons"></div></div></section>
+
+    <section class="section countdown reveal"><p class="eyebrow">MENUJU BABAK YANG BARU</p><h2>Pelan-pelan,<br>kita mulai lagi.</h2><div class="timer" id="timer"><div><strong id="days">00</strong><span>hari</span></div><i>:</i><div><strong id="hours">00</strong><span>jam</span></div><i>:</i><div><strong id="minutes">00</strong><span>menit</span></div><i>:</i><div><strong id="seconds">00</strong><span>detik</span></div></div><p id="countdownNote" class="muted"></p></section>
+
+    <section class="final section reveal"><div class="final-card"><div class="confetti">✦　✧　✦</div><p class="eyebrow">UNTUK KESEMPATAN BERIKUTNYA</p><h2>Terima kasih sudah<br>kembali dekat.</h2><p id="finalText"></p><button class="primary" id="surpriseBtn">Klik untuk kejutan <span>♥</span></button><p class="surprise" id="surprise"></p></div></section>
+  </main>
+  <footer>Made with love, for <span id="footerName">you</span> · <span id="year"></span></footer>
+  <div class="celebration" id="celebration" aria-hidden="true">
+    <canvas id="fireworksCanvas"></canvas>
+    <div class="celebration-content"><p class="eyebrow">BABAK BARU DIMULAI</p><h2>Selamat Tahun Baru,<br><em id="celebrationName">Sayang</em> ✨</h2><p>Semoga tahun ini membawa lebih banyak tawa, cerita, dan suka.</p><button class="primary" id="closeCelebration">Lanjutkan cerita kita <span>→</span></button></div>
+  </div>
+  <audio id="song" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html> 
